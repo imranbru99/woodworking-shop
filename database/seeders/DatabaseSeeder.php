@@ -250,5 +250,7 @@ Staff: bench and install updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
